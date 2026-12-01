@@ -53,7 +53,8 @@ jest.mock('basic-ftp', () => ({
   })),
 }));
 
-it('stores decoded guest filenames distinctly and keeps original names safe for preview headers', async () => {
+it('stores decoded guest filenames distinctly ' +
+  'and keeps original names safe for preview headers', async () => {
   jest.useFakeTimers();
   try {
     for (const originalname of ['a\nb.txt', 'a\rb.txt', 'a_b.txt']) {
