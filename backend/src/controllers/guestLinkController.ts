@@ -398,7 +398,7 @@ export const uploadViaGuestLink = async (req: Request, res: Response): Promise<v
     const fileService = new FileService(prisma);
 
     // Get file information from multer
-    const originalFilename = req.file.originalname;
+    const originalFilename = req.file.originalname.replace(/\r/g, '%0D').replace(/\n/g, '%0A');
     const mimeType = req.file.mimetype;
     const fileSize = req.file.size;
     const fileBuffer = req.file.buffer;
