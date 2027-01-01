@@ -176,7 +176,7 @@ export const useHighContrast = () => {
 
 // Utility function to generate accessible IDs
 export const generateId = (prefix: string = 'element') => {
-  return `${prefix}-${Math.random().toString(36).substr(2, 9)}`;
+  return `${prefix}-${Math.random().toString(36).slice(2, 11)}`;
 };
 
 // Utility function to check color contrast ratio
